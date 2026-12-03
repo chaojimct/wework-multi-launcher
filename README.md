@@ -4,6 +4,10 @@
 
 Unlike other "multi-instance" tools that only dismiss the mutex and start N processes sharing one data folder, this launcher gives **each account a fully independent profile**, and adds a small GUI to manage them: name them, open one, open all, keep them in the tray.
 
+![启动器界面](screenshot.png)
+
+*账号列表带状态与磁盘占用，一键全开或单独打开；示例中前两个账号名已打码。*
+
 轻量、零依赖：Windows 自带的 PowerShell 5.1 即可运行，不需要安装 Python、Node 或任何 exe。
 
 ---
