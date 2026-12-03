@@ -1,0 +1,15 @@
+# 运行时生成，含本机路径、账号 vid 与真实昵称，绝不提交
+accounts.json
+launcher.log
+
+# 交付打包产物
+*.zip
+交付包/
+
+# 工具目录
+.workbuddy/
+
+# 系统杂项
+Thumbs.db
+desktop.ini
+.DS_Store
