@@ -33,7 +33,7 @@ Unlike other "multi-instance" tools that only dismiss the mutex and start N proc
 
 ## 快速开始
 
-1. 下载本仓库（`Code` → `Download ZIP`，或 `git clone`）
+1. 从 [Releases](https://github.com/chaojimct/wework-multi-launcher/releases/latest) 下载 `wework-multi-launcher-v1.0.0.zip` 并解压（或 `git clone` 本仓库）
 2. **把正在运行的企业微信完全退出**，包括右下角托盘图标右键退出
 3. 双击 `企业微信多开器.bat`
 4. 在列表里点「打开」启动某个槽位，或用「全部打开」
